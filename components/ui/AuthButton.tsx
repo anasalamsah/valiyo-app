@@ -60,7 +60,7 @@ export function AuthButton({ variant = "solid", className }: AuthButtonProps) {
   }
 
   return (
-    <div className="inline-flex flex-col items-start gap-1">
+    <div className="inline-flex flex-col items-start gap-1.5">
       <button
         type="button"
         onClick={handleClick}
@@ -74,6 +74,14 @@ export function AuthButton({ variant = "solid", className }: AuthButtonProps) {
           <span className="opacity-70">· Firebase not configured</span>
         )}
       </button>
+
+      <Link
+        href="/login"
+        className="text-[11px] font-semibold text-text-muted underline-offset-2 transition-colors hover:text-primary hover:underline"
+      >
+        Sign in with email
+      </Link>
+
       {error && <p className="text-[11px] text-red-500">{error}</p>}
     </div>
   );
