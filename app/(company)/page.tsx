@@ -7,12 +7,8 @@ import { SignInRedirect } from "@/components/company/KidsAccess";
 import { ContactBand, pageMetadata, ProjectList } from "@/components/company/Sections";
 import { company, pillars } from "@/config/company";
 
-export const metadata = pageMetadata(
-  "/",
-  "Valiyo | Pendidikan, Pelatihan, dan Teknologi",
-  company.description,
-);
-const icons = [GraduationCap, Presentation, MonitorCog];
+export const metadata = pageMetadata("/", company.title, company.description);
+const icons = [Presentation, GraduationCap, MonitorCog];
 
 export default function Home() {
   return (
@@ -52,15 +48,15 @@ export default function Home() {
             Dari Lampung untuk <em>Indonesia.</em>
           </h2>
           <p>
-            Valiyo adalah merek {company.name} yang berbasis di Bandar Lampung. Kami membantu keluarga,
-            sekolah, dan perusahaan menggunakan teknologi untuk belajar dan bekerja.
+            Valiyo adalah brand di bawah {company.name} yang berbasis di Bandar Lampung. Fokus kami
+            adalah pelatihan yang membantu tim menerapkan AI dalam pekerjaan sehari-hari.
           </p>
           <p>
-            Melalui tujuh lini layanan, kami mendampingi anak mengenali potensinya, melatih tim
-            menggunakan AI, dan mengembangkan aplikasi untuk bisnis.
+            Kami juga mendampingi guru dan pelajar dalam menggunakan teknologi, membantu keluarga
+            mengenali potensi anak lewat Valiyo Kids, serta mengembangkan aplikasi untuk bisnis.
           </p>
-          <Link href="/tentang" className="v-more">
-            Kenali Valiyo <ArrowRight size={18} />
+          <Link href="/tentang#tim" className="v-more">
+            Kenali tim Valiyo <ArrowRight size={18} />
           </Link>
         </div>
       </section>

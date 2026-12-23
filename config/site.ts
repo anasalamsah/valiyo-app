@@ -3,7 +3,7 @@ import type { NavLink } from "@/types/journey";
 
 export const siteConfig = {
   name: "Valiyo",
-  tagline: "Education. Training. Technology.",
+  tagline: "Training. Education. Technology.",
   description: company.description,
 };
 

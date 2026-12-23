@@ -4,27 +4,29 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { company } from "@/config/company";
 
 const slides = [
   {
+    image: "pelatihan",
+    label: "Valiyo Training",
+    heading: "Pelatihan AI untuk",
+    emphasis: "tim Anda.",
+    description:
+      "Dalam in-house training dan workshop, tim Anda berlatih menggunakan AI untuk tugas sehari-hari, seperti merangkum rapat dan menyusun laporan.",
+    href: "/layanan#pelatihan",
+    action: "Lihat Program",
+  },
+  {
     image: "valiyo",
-    label: "Education · Training · Technology",
+    label: "Training · Education · Technology",
+    lang: "en",
     heading: "Empowering People.",
     emphasis: "Engineering the Future.",
     description:
-      "Valiyo mengembangkan potensi manusia dan mendukung transformasi digital melalui pendidikan, pelatihan profesional, dan solusi teknologi.",
+      "Valiyo mengembangkan potensi manusia dan mendukung transformasi digital melalui pelatihan profesional, pendidikan, dan solusi teknologi.",
     href: "/layanan",
     action: "Jelajahi Layanan",
-  },
-  {
-    image: "pelatihan",
-    label: "Valiyo Training",
-    heading: "Keterampilan baru.",
-    emphasis: "Untuk tim Anda.",
-    description:
-      "Bantu tim Anda memanfaatkan AI dalam pekerjaan sehari-hari melalui pelatihan dan lokakarya yang disesuaikan dengan kebutuhan perusahaan.",
-    href: "/layanan#pelatihan",
-    action: "Lihat Pelatihan",
   },
   {
     image: "teknologi",
@@ -61,7 +63,7 @@ export function Hero() {
       <div className="v-wrap v-hero-inside">
         <div className="v-hero-copy" aria-live="polite" aria-atomic="true">
           <p className="v-eyebrow">{slide.label}</p>
-          <h1 lang={index === 0 ? "en" : "id"}>
+          <h1 lang={slide.lang}>
             {slide.heading}
             <br />
             <em>{slide.emphasis}</em>
@@ -71,9 +73,20 @@ export function Hero() {
             <Link className="v-btn" href={slide.href}>
               {slide.action} <ArrowRight size={18} />
             </Link>
-            <Link className="v-btn v-outline" href="/kemitraan">
-              Diskusi Kemitraan <ArrowUpRight size={18} />
-            </Link>
+            {slide.image === "pelatihan" ? (
+              <a
+                className="v-btn v-outline"
+                href={company.whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Chat WhatsApp <ArrowUpRight size={18} />
+              </a>
+            ) : (
+              <Link className="v-btn v-outline" href="/kemitraan">
+                Diskusi Kemitraan <ArrowUpRight size={18} />
+              </Link>
+            )}
           </div>
         </div>
         <div className="v-controls">

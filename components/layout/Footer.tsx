@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { company } from "@/config/company";
 import { navLinks, siteConfig } from "@/config/site";
 import { ecosystemProducts } from "@/config/ecosystem";
 
@@ -17,7 +18,7 @@ export function Footer() {
               {siteConfig.name}
             </p>
             <p className="mt-3 max-w-[220px] text-sm text-text-muted">
-              Pendidikan, pelatihan, dan teknologi.
+              Pelatihan, pendidikan, dan teknologi.
             </p>
           </div>
 
@@ -69,8 +70,16 @@ export function Footer() {
             </p>
             <ul className="mt-4 flex flex-col gap-2 text-sm text-text">
               <li>
+                <a href={company.whatsappUrl} target="_blank" rel="noreferrer" className="hover:text-primary">
+                  WhatsApp {company.whatsapp}
+                </a>
+              </li>
+              <li>
+                <a href={`mailto:${company.email}`} className="hover:text-primary">{company.email}</a>
+              </li>
+              <li>
                 <a
-                  href="https://instagram.com/valiyo.id"
+                  href={company.instagram}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-primary"

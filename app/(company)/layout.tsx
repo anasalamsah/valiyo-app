@@ -45,7 +45,7 @@ export default function CompanyLayout({ children }: { children: React.ReactNode 
             </div>
             <div>
               <strong>Perusahaan</strong>
-              {navigation.slice(1, 4).map(({ href, label }) => (
+              {navigation.slice(1, 5).map(({ href, label }) => (
                 <Link key={href} href={href}>
                   {label}
                 </Link>
@@ -59,11 +59,14 @@ export default function CompanyLayout({ children }: { children: React.ReactNode 
             </div>
             <div>
               <strong>Terhubung</strong>
-              <Link href="/kemitraan">Kemitraan</Link>
-              <Link href="/kontak">Kontak</Link>
+              <a href={company.whatsappUrl} target="_blank" rel="noreferrer">
+                WhatsApp {company.whatsapp}
+              </a>
+              <a href={`mailto:${company.email}`}>{company.email}</a>
               <a href={company.instagram} target="_blank" rel="noreferrer">
                 Instagram <ArrowUpRight size={14} />
               </a>
+              <Link href="/kontak">Kontak</Link>
             </div>
           </div>
           <div className="v-credit">

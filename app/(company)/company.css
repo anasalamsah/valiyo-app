@@ -133,7 +133,7 @@
 .v-account { font-size: 14px; padding: 0 21px; min-height: 46px; gap: 10px; }
 .v-toggle, .v-mobile { display: none; }
 
-/* A continuous sky behind the headline and architectural photograph. */
+/* Hero photography */
 .v-hero {
   position: relative;
   isolation: isolate;
@@ -142,6 +142,7 @@
 }
 .v-scene { position: absolute; inset: 0 0 0 35%; z-index: -1; animation: v-reveal .55s ease-out; }
 .v-scene img { object-fit: cover; object-position: 55% center; }
+.v-scene-pelatihan img { object-position: 65% 15%; }
 .v-scene::after {
   content: "";
   position: absolute;
@@ -232,7 +233,7 @@
 }
 .v-contact .v-wrap { padding-block: 74px; }
 .v-contact h2 { font-size: clamp(36px,3.2vw,54px); }
-.v-contact .v-eyebrow, .v-founders .v-eyebrow { color: var(--champagne); margin-bottom: 18px; }
+.v-contact .v-eyebrow { color: var(--champagne); margin-bottom: 18px; }
 .v-contact .v-btn { color: var(--navy); background: var(--champagne); flex-shrink: 0; }
 .v-contact .v-btn:hover { background: #ffda91; }
 .v-service { padding-block: clamp(55px,5vw,85px); }
@@ -272,10 +273,26 @@
 .v-faq { margin: var(--gap) auto 0; max-width: 920px; padding-top: 40px; }
 .v-faq summary { grid-template-columns: 1fr auto; font-size: 19px; }
 .v-faq details p { margin-left: 0; }
-.v-founders { padding: clamp(32px,4vw,70px); background: var(--navy); color: white; border-radius: 18px; }
-.v-founders h3 { margin-top: 36px; }
-.v-founders h3 + p { color: #d9e4f1; margin-top: 5px; }
-.v-founders svg { color: var(--champagne); }
+.v-team {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 50px);
+  margin-top: 36px;
+}
+.v-team article { border-top: 2px solid #c69a45; padding-top: 28px; }
+.v-team h3 { font-size: clamp(25px, 2vw, 34px); }
+.v-team p[lang] { color: #865d10; font-size: 15px; font-weight: 600; margin: 10px 0 14px; }
+.v-team p:last-child { color: var(--muted); }
+.v-direct { display: flex; gap: 20px; align-items: center; padding-block: 26px; color: var(--muted); }
+.v-direct + .v-direct { border-top: 1px solid var(--rule); }
+.v-direct svg { color: var(--gold); }
+.v-direct svg:last-child { margin-left: auto; }
+.v-direct strong { display: block; color: var(--navy); font-size: clamp(20px, 2vw, 30px); }
+.v-direct:hover strong { text-decoration: underline; text-underline-offset: 5px; }
+.v-location { padding: clamp(32px,4vw,70px); background: var(--navy); color: white; border-radius: 18px; }
+.v-location h3 { margin-top: 36px; }
+.v-location h3 + p { color: #d9e4f1; margin-top: 5px; }
+.v-location svg, .v-location .v-more:hover { color: var(--champagne); }
 .v-missions { padding-left: 22px; list-style: disc; }
 .v-missions li + li { margin-top: 8px; }
 .v-missions li::marker { color: var(--gold); }
@@ -290,7 +307,7 @@
 .v-legal h2 { margin-top: 40px; font-size: 32px; }
 .v-legal a { color: var(--navy); text-decoration: underline; }
 .v-footer { font-size: 15px; color: var(--muted); border-top: 1px solid #edf1f5; }
-.v-footer-grid { display: grid; grid-template-columns: 2fr repeat(3,1fr); padding-block: 64px; gap: 28px; }
+.v-footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.25fr; padding-block: 64px; gap: 28px; }
 .v-footer-grid > div { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
 .v-footer-grid p { margin-top: 13px; }
 .v-footer strong { margin-bottom: 6px; color: var(--navy); }
@@ -319,6 +336,8 @@
 }
 
 @media (max-width: 1020px) {
+  .v-team { grid-template-columns: 1fr; gap: 30px; }
+  .v-team article { padding-top: 22px; }
   .valiyo { --bar: 74px; }
   .v-nav, .v-admin { display: none; }
   .v-toggle { display: grid; place-items: center; min-height: 44px; min-width: 38px; }
@@ -333,6 +352,7 @@
   }
   .v-mobile [aria-current] { color: #885e0d; font-weight: 700; }
   .v-scene { left: 42%; }
+  .v-scene-pelatihan img { object-position: 81% center; }
   .v-hero-inside { min-height: 530px; padding-block: 66px 38px; }
   .v-hero .v-lead { font-size: 16px; max-width: 47vw; }
   .v-eyebrow, .v-hero .v-eyebrow { font-size: 11px; letter-spacing: .14em; }
@@ -376,6 +396,7 @@
   .v-actions .v-btn svg { width: 16px; }
   .v-scene { inset: auto 0 0; height: clamp(240px, 64vw, 342px); }
   .v-scene img { object-position: 50% 30%; }
+  .v-scene-pelatihan img { object-position: 66% top; }
   .v-scene-valiyo img { object-position: 50% top; }
   .v-scene::after {
     background: linear-gradient(180deg,#fafcfe,transparent 32%),

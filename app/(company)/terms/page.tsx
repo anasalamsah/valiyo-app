@@ -13,7 +13,7 @@ export default function Terms() {
       <p className="v-eyebrow">Valiyo</p>
       <h1>Syarat penggunaan</h1>
       <p>
-        Valiyo adalah merek PT Alfatih Digitama Sedaya. Ketentuan ini menjelaskan penggunaan situs
+        Valiyo adalah brand di bawah PT Alfatih Digitama Sedaya. Ketentuan ini menjelaskan penggunaan situs
         Valiyo dan layanan Valiyo Kids.
       </p>
       <h2>Akun keluarga</h2>

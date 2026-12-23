@@ -1,7 +1,7 @@
 import { ContactBand, Intro, pageMetadata, ProjectList } from "@/components/company/Sections";
 
 const description =
-  "Kenali program AI untuk karyawan, guru, dan pelajar, serta kerja sama Valiyo dengan lembaga pendidikan.";
+  "Jelajahi pengalaman Valiyo dalam corporate training, workshop AI untuk guru dan pelajar, serta kemitraan dengan lembaga pendidikan.";
 export const metadata = pageMetadata("/portofolio", "Portofolio | Valiyo", description);
 
 export default function Portfolio() {

@@ -2,10 +2,32 @@ export const company = {
   name: "PT Alfatih Digitama Sedaya",
   location: "Bandar Lampung, Indonesia",
   url: "https://www.valiyo.id",
+  email: "admin@valiyo.id",
+  whatsapp: "0853 8474 2499",
+  whatsappUrl: "https://wa.me/6285384742499",
   instagram: "https://www.instagram.com/valiyo.id/",
+  title: "Valiyo | Training, Education & Technology",
   description:
-    "Valiyo membantu individu, sekolah, dan perusahaan mengembangkan keterampilan dan menerapkan teknologi melalui pendidikan, pelatihan, dan pengembangan perangkat lunak.",
+    "Valiyo menyediakan in-house training dan workshop AI untuk perusahaan dan sekolah, program belajar untuk keluarga, serta solusi teknologi untuk bisnis.",
 };
+
+export const team = [
+  {
+    name: "Amanda Cindy Marantika",
+    roles: "Founder • Strategy • Partnership",
+    bio: "Amanda menentukan arah bisnis Valiyo dan membangun kemitraan dengan sekolah, perusahaan, dan institusi.",
+  },
+  {
+    name: "Anas Rosyid Alamsah",
+    roles: "Product • Development • Growth",
+    bio: "Sebagai Co-Founder, Anas memimpin pengembangan produk dan memperluas jangkauan layanan Valiyo.",
+  },
+  {
+    name: "Qotrun Nada Nafiah",
+    roles: "Quality • Brand • Experience",
+    bio: "Nada menjaga kualitas program dan memastikan pengalaman peserta mencerminkan karakter brand Valiyo.",
+  },
+];
 
 export const navigation = [
   { href: "/", label: "Beranda" },
@@ -18,8 +40,28 @@ export const navigation = [
 
 export const pillars = [
   {
+    id: "pelatihan",
+    name: "Training",
+    summary: "In-house training dan workshop AI untuk tim Anda.",
+    services: [
+      {
+        name: "Valiyo Training",
+        description:
+          "In-house training, workshop, dan pendampingan adopsi AI untuk perusahaan dan institusi. Kami menyesuaikan materi dan latihan dengan tugas sehari-hari peserta.",
+        href: company.whatsappUrl,
+        action: "Diskusikan training via WhatsApp",
+      },
+      {
+        name: "Valiyo Skill",
+        description:
+          "Kelas praktis bagi mahasiswa, karyawan, dan profesional. Topik meliputi dasar AI, personal branding, pembuatan produk digital, dan Meta Ads.",
+        href: "/kontak",
+      },
+    ],
+  },
+  {
     id: "pendidikan",
-    name: "Pendidikan",
+    name: "Education",
     summary: "Pembelajaran untuk anak, pelajar, dan pendidik.",
     services: [
       {
@@ -27,6 +69,7 @@ export const pillars = [
         description:
           "Anak usia 2–12 tahun belajar melalui permainan dan misi di Valiyo Learn. Orang tua dapat mengenali potensi anak lewat Valiyo Discovery.",
         href: "/kids",
+        action: "Jelajahi Valiyo Kids",
       },
       {
         name: "Valiyo Students",
@@ -43,27 +86,8 @@ export const pillars = [
     ],
   },
   {
-    id: "pelatihan",
-    name: "Pelatihan",
-    summary: "Pengembangan kompetensi dan produktivitas kerja.",
-    services: [
-      {
-        name: "Valiyo Skill",
-        description:
-          "Kelas praktis bagi mahasiswa, karyawan, dan profesional. Topik meliputi dasar AI, personal branding, pembuatan produk digital, dan Meta Ads.",
-        href: "/kontak",
-      },
-      {
-        name: "Valiyo Training",
-        description:
-          "Lokakarya, pelatihan internal perusahaan, dan pendampingan tim untuk menerapkan AI dalam pekerjaan sehari-hari.",
-        href: "/kontak",
-      },
-    ],
-  },
-  {
     id: "teknologi",
-    name: "Teknologi",
+    name: "Technology",
     summary: "Perangkat lunak dan otomasi untuk bisnis.",
     services: [
       {
@@ -71,6 +95,7 @@ export const pillars = [
         description:
           "Pengembangan aplikasi, dashboard penjualan dan pemasaran, sistem pemantauan operasional, serta otomasi sesuai alur kerja bisnis.",
         href: "/kontak",
+        action: "Diskusikan proyek",
       },
     ],
   },
@@ -79,7 +104,7 @@ export const pillars = [
 export const partnership = {
   name: "Valiyo B2B",
   description:
-    "Kami bekerja sama dengan sekolah, perusahaan, dan institusi untuk menyesuaikan program belajar, pelatihan tim, dan pengembangan perangkat lunak dengan kebutuhan masing-masing mitra.",
+    "Kami merancang training AI untuk perusahaan, sekolah, dan institusi. Mitra juga dapat menyesuaikan akses program belajar atau bekerja sama dengan kami untuk mengembangkan software.",
   href: "/kemitraan",
 };
 

@@ -16,7 +16,7 @@ export default function Services() {
       <Intro
         label="Layanan kami"
         title="Tiga pilar, tujuh layanan"
-        description="Temukan program belajar, pelatihan profesional, atau pengembangan perangkat lunak yang sesuai dengan kebutuhan Anda."
+        description="Temukan program training AI untuk tim Anda, pilih kelas pengembangan diri, atau jelajahi layanan pendidikan dan teknologi Valiyo."
       />
       <div className="v-wrap">
         {pillars.map(({ id, name, services }) => (
@@ -30,6 +30,11 @@ export default function Services() {
                 alt=""
                 sizes="(max-width:740px) 100vw, 42vw"
               />
+              {id === "pelatihan" && (
+                <Link className="v-more" href="/portofolio">
+                  Lihat pengalaman training <ArrowRight size={18} />
+                </Link>
+              )}
             </div>
             <div>
               {services.map((service) => (
@@ -39,7 +44,7 @@ export default function Services() {
                     <ArrowRight size={19} />
                   </h3>
                   <p>{service.description}</p>
-                  <span>{service.href === "/kids" ? "Jelajahi Valiyo Kids" : "Tanyakan layanan"}</span>
+                  <span>{service.action ?? "Tanyakan layanan"}</span>
                 </Link>
               ))}
             </div>

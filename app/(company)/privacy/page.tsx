@@ -13,7 +13,7 @@ export default function Privacy() {
       <p className="v-eyebrow">Valiyo</p>
       <h1>Privasi pengguna</h1>
       <p>
-        Valiyo, merek PT Alfatih Digitama Sedaya, menggunakan data akun dan profil anak untuk
+        Valiyo, brand di bawah PT Alfatih Digitama Sedaya, menggunakan data akun dan profil anak untuk
         menyediakan layanan belajar dan laporan bagi keluarga.
       </p>
       <h2>Akun dan akses</h2>

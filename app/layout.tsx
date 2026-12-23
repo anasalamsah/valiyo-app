@@ -4,10 +4,10 @@ import "./globals.css";
 import { AuthProvider } from "@/components/providers/AuthProvider";
 
 export const metadata: Metadata = {
-  title: "Valiyo | Pendidikan, Pelatihan, dan Teknologi",
+  title: company.title,
   description: company.description,
   openGraph: {
-    title: "Valiyo | Pendidikan, Pelatihan, dan Teknologi",
+    title: company.title,
     description: company.description,
     siteName: "Valiyo",
     type: "website",

@@ -16,7 +16,12 @@ export function pageMetadata(path: string, title: string, description: string): 
       siteName: "Valiyo",
       type: "website",
       locale: "id_ID",
-      images: [{ url: company.url + "/company/valiyo.webp", alt: "Valiyo" }],
+      images: [
+        {
+          url: company.url + (path === "/" ? "/company/pelatihan.webp" : "/company/valiyo.webp"),
+          alt: "Valiyo",
+        },
+      ],
     },
   };
 }
@@ -66,8 +71,8 @@ export function ContactBand() {
     <section className="v-contact">
       <div className="v-wrap v-row">
         <div>
-          <p className="v-eyebrow">Kemitraan</p>
-          <h2>Apa yang ingin Anda kembangkan?</h2>
+          <p className="v-eyebrow">Valiyo Training</p>
+          <h2>Rencanakan pelatihan untuk tim Anda.</h2>
         </div>
         <Link href="/kontak" className="v-btn">
           Hubungi Kami <ArrowUpRight size={19} />
