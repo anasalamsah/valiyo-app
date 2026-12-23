@@ -3,7 +3,7 @@ import type { EcosystemStatus } from "@/types/ecosystem";
 
 const statusStyles: Record<EcosystemStatus, string> = {
   live: "bg-accent/15 text-[#1f7a6c]",
-  "coming-soon": "bg-black/5 text-text-muted",
+  program: "bg-black/5 text-text-muted",
   b2b: "bg-secondary/25 text-[#7a5e00]",
 };
 
