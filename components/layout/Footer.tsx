@@ -17,7 +17,7 @@ export function Footer() {
               {siteConfig.name}
             </p>
             <p className="mt-3 max-w-[220px] text-sm text-text-muted">
-              Digital learning experiences for every stage of growth.
+              Pendidikan, pelatihan, dan teknologi.
             </p>
           </div>
 
@@ -27,7 +27,7 @@ export function Footer() {
             </p>
             <ul className="mt-4 flex flex-col gap-2 text-sm text-text">
               <li>
-                <Link href="#products" className="hover:text-primary">
+                <Link href="/layanan" className="hover:text-primary">
                   Products
                 </Link>
               </li>

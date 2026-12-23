@@ -1,13 +1,8 @@
+import { partnership, pillars } from "@/config/company";
+import { PRODUCT_URLS } from "@/config/products";
 import type { EcosystemProduct } from "@/types/ecosystem";
 
-/**
- * The 5 Valiyo product lines shown on the homepage "Ecosystem" section.
- *
- * Only Valiyo Kids is live today (Learn + Discovery, both real routes —
- * see config/products.ts). The rest are not built yet; per the brief,
- * they must never be presented as already available. `status` drives the
- * badge and whether the CTA is a real link or a disabled label.
- */
+// The application menu keeps the existing direct Learn shortcut for families.
 export const ecosystemProducts: EcosystemProduct[] = [
   {
     id: "kids",
@@ -16,43 +11,29 @@ export const ecosystemProducts: EcosystemProduct[] = [
     status: "live",
     statusLabel: "Live",
     ctaLabel: "Explore Kids",
-    href: "/learn",
+    href: PRODUCT_URLS.learn,
     subProducts: ["Valiyo Learn", "Valiyo Discovery"],
   },
+  ...pillars.flatMap((pillar) =>
+    pillar.services
+      .filter((service) => service.href !== "/kids")
+      .map((service) => ({
+        id: service.name.toLowerCase().replaceAll(" ", "-"),
+        name: service.name,
+        tagline: pillar.summary,
+        status: "program" as const,
+        statusLabel: pillar.name,
+        ctaLabel: "Lihat layanan",
+        href: `/layanan#${pillar.id}`,
+      })),
+  ),
   {
-    id: "students",
-    name: "Valiyo Students",
-    tagline: "Use AI to support study and career preparation.",
-    status: "coming-soon",
-    statusLabel: "Coming Soon",
-    ctaLabel: "Coming Soon",
-    href: "#",
-  },
-  {
-    id: "skill",
-    name: "Valiyo Skill",
-    tagline: "Build practical digital skills for work and beyond.",
-    status: "coming-soon",
-    statusLabel: "Coming Soon",
-    ctaLabel: "Coming Soon",
-    href: "#",
-  },
-  {
-    id: "teacher",
-    name: "Valiyo Teacher",
-    tagline: "Your digital assistant for everyday school administration.",
-    status: "coming-soon",
-    statusLabel: "Coming Soon",
-    ctaLabel: "Coming Soon",
-    href: "#",
-  },
-  {
-    id: "ai-future-lab",
-    name: "Valiyo AI Future Lab",
-    tagline: "AI programs and solutions for schools and organizations.",
+    id: "b2b",
+    name: partnership.name,
+    tagline: "Kemitraan untuk sekolah, perusahaan, dan institusi.",
     status: "b2b",
     statusLabel: "B2B",
-    ctaLabel: "Explore AI Future Lab",
-    href: "#",
+    ctaLabel: "Kemitraan",
+    href: partnership.href,
   },
 ];

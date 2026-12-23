@@ -1,15 +1,14 @@
+import { company } from "@/config/company";
 import type { Metadata } from "next";
 import "./globals.css";
 import { AuthProvider } from "@/components/providers/AuthProvider";
 
 export const metadata: Metadata = {
-  title: "Valiyo | Digital Learning for Every Stage of Growth",
-  description:
-    "Valiyo is a digital learning platform for children, students, teachers, and lifelong learners, designed to make learning, discovery, and growth more engaging and meaningful.",
+  title: "Valiyo | Pendidikan, Pelatihan, dan Teknologi",
+  description: company.description,
   openGraph: {
-    title: "Valiyo | Digital Learning for Every Stage of Growth",
-    description:
-      "Valiyo is a digital learning platform for children, students, teachers, and lifelong learners, designed to make learning, discovery, and growth more engaging and meaningful.",
+    title: "Valiyo | Pendidikan, Pelatihan, dan Teknologi",
+    description: company.description,
     siteName: "Valiyo",
     type: "website",
   },
@@ -25,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="id">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
