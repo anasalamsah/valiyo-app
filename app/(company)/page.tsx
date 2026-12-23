@@ -45,11 +45,11 @@ export default function Home() {
         <div>
           <p className="v-eyebrow">Tentang Valiyo</p>
           <h2>
-            Dari Lampung untuk <em>Indonesia.</em>
+            Keterampilan yang <em>langsung terpakai.</em>
           </h2>
           <p>
-            Valiyo adalah brand di bawah {company.name} yang berbasis di Bandar Lampung. Fokus kami
-            adalah pelatihan yang membantu tim menerapkan AI dalam pekerjaan sehari-hari.
+            Valiyo adalah brand di bawah {company.name}. Dalam pelatihan AI, peserta
+            berlatih menyelesaikan tugas yang mereka hadapi di tempat kerja.
           </p>
           <p>
             Kami juga mendampingi guru dan pelajar dalam menggunakan teknologi, membantu keluarga

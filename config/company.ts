@@ -139,7 +139,7 @@ export const projects = [
   },
   {
     title: "AI Fundamental & Generative AI",
-    client: "Siswa sekolah di Bandar Lampung",
+    client: "Pelajar peserta Valiyo Students",
     category: "Pendidikan",
     detail:
       "Program Valiyo Students yang dimulai pada April 2026 memperkenalkan konsep dasar AI dan penggunaan AI generatif kepada siswa sekolah.",

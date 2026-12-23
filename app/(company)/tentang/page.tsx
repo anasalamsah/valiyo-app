@@ -6,7 +6,7 @@ import { company, team } from "@/config/company";
 export const metadata = pageMetadata(
   "/tentang",
   "Tentang Kami | Valiyo",
-  "Kenali tim Valiyo di balik program training, pendidikan, dan layanan teknologi dari Bandar Lampung.",
+  "Kenali tim Valiyo di balik program training, pendidikan, dan layanan teknologi.",
 );
 
 export default function About() {
@@ -15,7 +15,7 @@ export default function About() {
       <Intro
         label="Tentang kami"
         title="Mengenal Valiyo"
-        description={`Valiyo adalah brand di bawah ${company.name} yang berbasis di ${company.location}. Kami berfokus pada training untuk perusahaan dan institusi, serta menyediakan program pendidikan dan solusi teknologi.`}
+        description={`Valiyo adalah brand di bawah ${company.name}. Kami berfokus pada training untuk perusahaan dan institusi, serta menyediakan program pendidikan dan solusi teknologi.`}
       />
       <section className="v-wrap v-section" id="tim">
         <h2>

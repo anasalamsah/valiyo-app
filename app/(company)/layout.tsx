@@ -37,11 +37,7 @@ export default function CompanyLayout({ children }: { children: React.ReactNode 
               <Link href="/">
                 <Image src="/company/logo.png" unoptimized width={132} height={36} alt="Valiyo" />
               </Link>
-              <p>
-                {company.name}
-                <br />
-                {company.location}
-              </p>
+              <p>{company.name}</p>
             </div>
             <div>
               <strong>Perusahaan</strong>
